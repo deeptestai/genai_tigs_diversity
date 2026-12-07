@@ -17,7 +17,7 @@ from torchvision import transforms
 from collections import Counter
 from celeb_classifier.celeb_resnet_model import AttributeClassifier
 import sys
-sys.path.append("/home/vincenzo.riccio/ddpm_diffuser/style-generator/compute-perturbation")
+sys.path.append("./compute-perturbation")
 import celeb_sd_params
 #run =wandb.init(project="sinvadtestfitness2")
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
